@@ -1,0 +1,42 @@
+
+
+* {
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+}
+
+.head1 {
+     font-size: 48px;
+     font-weight: 600;
+     line-height: 56px;
+     color: var(--primary-color);
+}
+.productContainer{
+    /* display      :grid; */
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* gap: 10px; */
+}
+.productItem{
+   /* border: 1px solid grey; */
+   border-radius: 10px;
+   overflow: hidden; 
+}
+/* .productImage{
+    width: 100%;
+} */
+.productTitle{
+    
+}
+.productPrice{
+    
+}
+
+.footerClass{
+    background-color:#F0EDE9;
+}
+
+.productContainer{
+    background-color: #FCF9F5;
+}
